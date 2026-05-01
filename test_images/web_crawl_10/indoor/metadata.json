@@ -1,0 +1,122 @@
+[
+  {
+    "category": "indoor",
+    "file": "indoor/01_indoor_interior_room_office.jpg",
+    "query": "interior,room,office",
+    "request_url": "https://loremflickr.com/900/600/interior,room,office?random=indoor_1",
+    "resolved_url": "https://loremflickr.com/cache/resized/2627_5824860031_5f44f02f4a_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "06a505262c0da4fb0ce8649a0c5e50bc1299193e5650014aaa481f2bc53300a3"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/02_indoor_livingroom_interior.jpg",
+    "query": "livingroom,interior",
+    "request_url": "https://loremflickr.com/900/600/livingroom,interior?random=indoor_2",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_51505109620_0095473a4c_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "fab5cb50db030c32f63a06e4a153b0f04c736d817e760c277f7392f9d18e46d5"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/03_indoor_classroom_interior.jpg",
+    "query": "classroom,interior",
+    "request_url": "https://loremflickr.com/900/600/classroom,interior?random=indoor_3",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_50701426586_37ebd2693a_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "abfe670042d97e9c109df94003f6dd91adcc332cde4d6be6016b16397608786a"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/04_indoor_kitchen_interior.jpg",
+    "query": "kitchen,interior",
+    "request_url": "https://loremflickr.com/900/600/kitchen,interior?random=indoor_4",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_54522167498_e15bb1ed4e_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "79a42fb5ccb0afc16085ec9328a0f8d47275186e611954fc2790271bb6ca8445"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/05_indoor_interior_room_office.jpg",
+    "query": "interior,room,office",
+    "request_url": "https://loremflickr.com/900/600/interior,room,office?random=indoor_5",
+    "resolved_url": "https://loremflickr.com/cache/resized/8307_7817428096_2f0e78448d_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "19f10bf7fc21c4962f3b38660652500d087d80ce426bf5d3a8abd8cdb1e847bf"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/06_indoor_livingroom_interior.jpg",
+    "query": "livingroom,interior",
+    "request_url": "https://loremflickr.com/900/600/livingroom,interior?random=indoor_6",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_51612830924_d995c4fbfa_h_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "3f176920f0ca510d6b0333e767dea870cf44406cd29fc1f9ff37f889a6c9c3a3"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/07_indoor_classroom_interior.jpg",
+    "query": "classroom,interior",
+    "request_url": "https://loremflickr.com/900/600/classroom,interior?random=indoor_7",
+    "resolved_url": "https://loremflickr.com/cache/resized/4423_37156727142_ab23771a1c_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "6fb9e33980f7d1191c01f9264a3a8ee6ac8951c5fbd1668a50b21b4decc9345a"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/08_indoor_kitchen_interior.jpg",
+    "query": "kitchen,interior",
+    "request_url": "https://loremflickr.com/900/600/kitchen,interior?random=indoor_8",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_51820152576_9d3fc86da8_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "b0b4bad7f25717fdfd9d8582c997a5d5c6ec6f3861594eb310cc3d68fc4f3ce4"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/09_indoor_interior_room_office.jpg",
+    "query": "interior,room,office",
+    "request_url": "https://loremflickr.com/900/600/interior,room,office?random=indoor_9",
+    "resolved_url": "https://loremflickr.com/cache/resized/3323_3407011795_deff8d17e0_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "b61ae67025a14b03950dc2644e401139ea623773b53fc07f6b49eb9919b4427a"
+  },
+  {
+    "category": "indoor",
+    "file": "indoor/10_indoor_livingroom_interior.jpg",
+    "query": "livingroom,interior",
+    "request_url": "https://loremflickr.com/900/600/livingroom,interior?random=indoor_10",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_53466226359_36518ac35a_h_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "436c7e8e5fffc4d327372d23035e8667a4c177dbb8cae06dc882d7b0fbb78e80"
+  }
+]

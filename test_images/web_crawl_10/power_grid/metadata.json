@@ -1,0 +1,122 @@
+[
+  {
+    "category": "power_grid",
+    "file": "power_grid/01_power_grid_electrical_substation.jpg",
+    "query": "electrical,substation",
+    "request_url": "https://loremflickr.com/900/600/electrical,substation?random=power_grid_1",
+    "resolved_url": "https://loremflickr.com/cache/resized/1980_46251162651_8a34707144_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "c5aa4b1d891c6e0fce74d6003d322d46715195b9c3e97139608b862e34139956"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/02_power_grid_powerlines_electricity.jpg",
+    "query": "powerlines,electricity",
+    "request_url": "https://loremflickr.com/900/600/powerlines,electricity?random=power_grid_2",
+    "resolved_url": "https://loremflickr.com/cache/resized/7805_47538559301_89ca4d886c_h_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "495f293770070087ad9eb92ee6196f112f326b17627eddf12aa1ae7e1810515f"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/03_power_grid_transmission_tower.jpg",
+    "query": "transmission,tower",
+    "request_url": "https://loremflickr.com/900/600/transmission,tower?random=power_grid_3",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_54231339227_97b87a1698_k_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "c89d4b95e7753c2c9c795c98fd1bda50cf0c0d2f6be8d5d266b812ac9b267a53"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/04_power_grid_power_grid.jpg",
+    "query": "power,grid",
+    "request_url": "https://loremflickr.com/900/600/power,grid?random=power_grid_4",
+    "resolved_url": "https://loremflickr.com/cache/resized/953_40779310385_cb1c7d1a23_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "6523ff1b9b82008efed300145fde11ec8b431a1ebcd8494ac5f09e2464b212c7"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/05_power_grid_electrical_substation.jpg",
+    "query": "electrical,substation",
+    "request_url": "https://loremflickr.com/900/600/electrical,substation?random=power_grid_5",
+    "resolved_url": "https://loremflickr.com/cache/resized/3672_9673863397_62a6355101_h_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "512074034c0c684edf80b2bae0aac3aeb2295f28b1dd6e77441fc6b8f98b8d89"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/06_power_grid_powerlines_electricity.jpg",
+    "query": "powerlines,electricity",
+    "request_url": "https://loremflickr.com/900/600/powerlines,electricity?random=power_grid_6",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_50127649556_21fe34ee79_b_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "d8e8482c2d025efcf9eaf3910fa5e70c8436661d13363cd6a295cd605cfcabfe"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/07_power_grid_transmission_tower.jpg",
+    "query": "transmission,tower",
+    "request_url": "https://loremflickr.com/900/600/transmission,tower?random=power_grid_7",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_53210182898_8e597a38ad_h_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "6e3216752bdf9fdc7e9aca20fc89c62650841a182ee3e7896fe4b29e3420dcfe"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/08_power_grid_power_grid.jpg",
+    "query": "power,grid",
+    "request_url": "https://loremflickr.com/900/600/power,grid?random=power_grid_8",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_41088203374_85f63805f2_h_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "78187999d9e415e6d0f8001ef19b17f90774eadfdd59d8a81f5029378e640286"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/09_power_grid_electrical_substation.jpg",
+    "query": "electrical,substation",
+    "request_url": "https://loremflickr.com/900/600/electrical,substation?random=power_grid_9",
+    "resolved_url": "https://loremflickr.com/cache/resized/2869_13784457753_b19bce02b8_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "505daddd13c7bc6d800fcbf6907152779ec9a954d105a159974a2dfa9a725417"
+  },
+  {
+    "category": "power_grid",
+    "file": "power_grid/10_power_grid_powerlines_electricity.jpg",
+    "query": "powerlines,electricity",
+    "request_url": "https://loremflickr.com/900/600/powerlines,electricity?random=power_grid_10",
+    "resolved_url": "https://loremflickr.com/cache/resized/65535_51867658733_bde47c63e8_h_900_600_nofilter.jpg",
+    "saved_size": [
+      900,
+      600
+    ],
+    "sha256": "78153e82070efb0e65eeb0e87d7f4aa128e1eedd1d39e0588dbbaf77d12b8a85"
+  }
+]
